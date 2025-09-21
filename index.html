@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Food Ordering System</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    label { display: block; margin-top: 10px; }
+    button { margin-top: 15px; padding: 10px 15px; cursor: pointer; }
+    .result { margin-top: 20px; padding: 10px; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <h2>🍴 Restaurant Food Ordering System</h2>
+
+  <form id="orderForm">
+    <label>
+      Restaurant Open?
+      <select id="openHours">
+        <option value="true">Yes</option>
+        <option value="false">No</option>
+      </select>
+    </label>
+
+    <label>
+      Total Order Amount (₹):
+      <input type="number" id="totalAmount" value="1200" min="0">
+    </label>
+
+    <label>
+      Menu Item (Choose number):
+      <select id="menuItem">
+        <option value="1">1 - Pizza</option>
+        <option value="2">2 - Burger</option>
+        <option value="3">3 - Pasta</option>
+        <option value="4">4 - Salad</option>
+      </select>
+    </label>
+
+    <label>
+      Delivery Location:
+      <select id="deliveryLocation">
+        <option value="nearby">Nearby</option>
+        <option value="far">Far</option>
+      </select>
+    </label>
+
+    <button type="button" onclick="processOrder()">Place Order</button>
+  </form>
+
+  <div class="result" id="resultBox"></div>
+
+  <script src="./foodorder.js"></script>
+
+  
+</body>
+</html>
